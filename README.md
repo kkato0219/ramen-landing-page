@@ -5,7 +5,7 @@ with a dark Japanese style and deep red accent.
 Built with HTML and CSS.
 
 ## Live Demo
-https://kkato0219.github.io/ramen-lp/
+https://kkato0219.github.io/ramen-landing-page/
 
 ## Screenshots
 
